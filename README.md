@@ -1,6 +1,6 @@
 # dotfiles
 
-Single personal **dotfiles** repo for Ali across Linux, macOS, WSL, and Windows.
+My shell, editor, and terminal configuration for Linux, macOS, WSL, and Windows.
 
 ## Source of truth
 
@@ -35,6 +35,16 @@ It intentionally does **not** include notes, journaling, or CV material.
 - Legacy/old repos stay under `archive/` until intentionally pruned
 
 ## Quick start
+
+If you already have a checkout, use its path in the commands below. For a fresh clone, preview the changes before applying them.
+
+```sh
+git clone https://github.com/ali-aljufairi/dotfiles.git ~/dotfiles
+cd ~/dotfiles
+./bootstrap/sync-home.sh
+```
+
+Review the [bootstrap scripts](bootstrap/) for your platform and back up any local settings you want to keep.
 
 ### Linux
 
